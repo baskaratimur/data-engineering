@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: sumber_db          # nama sumber
+    database: destination_db        # nama database
+    schema: public           # schema
+    tables:
+      - name: manusia
+      - name: job

@@ -1,0 +1,12 @@
+FROM apache/airflow:2.9.2
+
+# switch ke root karena apt-get butuh root
+USER root
+
+# update postgresql client ke versi 17
+RUN apt-get update \
+    && apt-get install -y postgresql-client-17 \
+    && rm -rf /var/lib/apt/lists/*
+
+# setelah selesai balik lagi ke user airflow
+USER airflow

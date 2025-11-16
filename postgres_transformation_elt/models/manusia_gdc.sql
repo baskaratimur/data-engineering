@@ -1,0 +1,1 @@
+select nama, umur, alamat, j.nama_job from {{ source('sumber_db', 'manusia') }} join {{ source('sumber_db', 'job') }} as j on manusia.job_id = j.job_id where alamat = 'GDC'
