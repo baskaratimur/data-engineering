@@ -47,6 +47,7 @@ services:
     volumes:
       - ./airflow/dags:/opt/airflow/dags
       - ./elt_script:/opt/airflow/elt_script
+      - ./etl_script:/opt/airflow/etl_script
       - ./postgres_transformation_elt:/opt/dbt
       - ~/.dbt:/root/.dbt
       - /var/run/docker.sock:/var/run/docker.sock
@@ -79,6 +80,7 @@ services:
     volumes:
       - ./airflow/dags:/opt/airflow/dags
       - ./elt_script:/opt/airflow/elt_script
+      - ./etl_script:/opt/airflow/etl_script
       - ./postgres_transformation_elt:/opt/dbt
       - ~/.dbt:/root/.dbt
       - /var/run/docker.sock:/var/run/docker.sock

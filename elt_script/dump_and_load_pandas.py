@@ -2,7 +2,7 @@ import psycopg2
 import pandas as pd
 import os
 
-# Folder untuk menyimpan CSV sementara
+
 CSV_MANUSIA_PATH = "/opt/airflow/elt_script/folder/manusia.csv"
 CSV_JOB_PATH = "/opt/airflow/elt_script/folder/job.csv"
 
@@ -36,7 +36,6 @@ def load_manusia_from_csv():
     )
     cur = dest_conn.cursor()
     
-    # Optional: truncate table sebelum load agar tidak duplicate
     cur.execute("TRUNCATE TABLE manusia RESTART IDENTITY CASCADE;")
     
     with open(CSV_MANUSIA_PATH, 'r') as f:

@@ -2,10 +2,11 @@
 __pycache__/
 *.py[codz]
 *$py.class
-
+data_engineered_books.csv
+connect.py
 # C extensions
 *.so
-
+livecod.py
 # Distribution / packaging
 .Python
 build/

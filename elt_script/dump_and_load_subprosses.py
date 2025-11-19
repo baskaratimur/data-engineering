@@ -1,6 +1,6 @@
 import subprocess
 
-# 1️⃣ Truncate dulu di destination_db
+
 truncate_command = [
     'psql',
     '-h', 'destination_postgres',
@@ -10,7 +10,6 @@ truncate_command = [
 ]
 subprocess.run(truncate_command, env={'PGPASSWORD': 'password'}, check=True)
 
-# 2️⃣ Dump dari source
 dump_command = [
     'pg_dump',
     '-h', 'host.docker.internal',
